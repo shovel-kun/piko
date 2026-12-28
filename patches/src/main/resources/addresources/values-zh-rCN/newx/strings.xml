@@ -495,6 +495,8 @@
     <string name="piko_newx_translation_inline_summary">X 帖子内的翻译按钮会用所选服务替代 Grok。选择 FxTwitter 时，此处改用 Google 翻译。</string>
     <string name="piko_newx_translation_translator_title">翻译服务</string>
     <string name="piko_newx_translation_translator_summary">选择免费或自定义的翻译服务及目标语言</string>
+    <string name="piko_newx_translation_automatic_title">自动翻译帖子</string>
+    <string name="piko_newx_translation_automatic_summary">使用您选择的翻译工具和目标语言翻译显示的帖子和引用内容。将帖子文本发送至翻译服务提供商。若无法连接，FxTwitter 将自动切换至 Google 翻译。</string>
     <string name="piko_newx_group_bookmark_folders_title">书签文件夹</string>
     <string name="piko_newx_group_bookmark_folders_summary">无需订阅 Premium，即可用本地书签文件夹整理帖子</string>
     <string name="piko_newx_bookmark_folders_title">书签文件夹</string>
