@@ -71,9 +71,9 @@ To patch with Twitter version 11.88 to 12.4, you must include patches from anoth
 ## ⚙️ Patch Details
 
 <!-- PATCHES_START -->
-> **[v3.13.0](https://github.com/crimera/piko/releases/tag/v3.13.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;206 patches total
+> **[v3.13.1](https://github.com/shovel-kun/piko/releases/tag/v3.13.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;207 patches total
 <details>
-<summary>📦 NewX&nbsp;&nbsp;•&nbsp;&nbsp;56 patches</summary>
+<summary>📦 NewX&nbsp;&nbsp;•&nbsp;&nbsp;57 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -120,6 +120,7 @@ To patch with Twitter version 11.88 to 12.4, you must include patches from anoth
 | [NewX: Hide timeline tabs bar](#newx-hide-timeline-tabs-bar) | Removes the For You and Following tabs bar from NewX home timelines, with an option to hide the add-tab (+) button. |  |
 | [NewX: Hide who to follow](#newx-hide-who-to-follow) | Hides recommended-user sections ("Who to follow") from NewX timelines and profile pages. |  |
 | [NewX: Inline download button](#newx-inline-download-button) | Adds a Download button below NewX posts and saves media to a folder you choose, with a customizable filename template. |  |
+| [NewX: Keep deleted posts](#newx-keep-deleted-posts) | Keeps a loaded post in NewX timelines when you interact with it after its author deleted it. |  |
 | [NewX: Native text selection menu](#newx-native-text-selection-menu) | Restores Android's native floating text selection menu with Share and standard PROCESS_TEXT actions. |  |
 | [NewX: Open canonical URLs](#newx-open-canonical-urls) | Opens the expanded (canonical) URL directly when clicking links instead of the shortened t.co link. |  |
 | [NewX: Permanent share links](#newx-permanent-share-links) | Uses stable account and post IDs in shared links when enabled. |  |

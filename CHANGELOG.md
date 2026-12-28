@@ -1,3 +1,9 @@
+## [3.13.1](https://github.com/shovel-kun/piko/compare/v3.13.0...v3.13.1) (2026-12-28)
+
+### ✨ New Features
+
+* **Twitter:** Add Keep deleted posts patch for NewX ([cb088b6](https://github.com/shovel-kun/piko/commit/cb088b6de1e9462b246dfc7c75c9beed57457c17))
+
 ## [3.13.0](https://github.com/crimera/piko/compare/v3.12.0...v3.13.0) (2026-12-24)
 
 ### 🐛 Bug Fixes
