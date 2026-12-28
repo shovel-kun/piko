@@ -742,7 +742,7 @@ private fun resolveIconField(resourceName: String, iconType: String): FieldRefer
     return requireExactlyOne("NewX $resourceName icon field", fields)
 }
 
-private fun resolveKotlinUnitField(): FieldReference {
+internal fun resolveKotlinUnitField(): FieldReference {
     val unitClass = classDefByOrNull("Lkotlin/Unit;")
         ?: throw PatchException("Kotlin Unit class was not found")
     return requireExactlyOne(
